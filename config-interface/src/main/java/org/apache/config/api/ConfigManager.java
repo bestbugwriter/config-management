@@ -1,4 +1,4 @@
-package org.apache.config.core;
+package org.apache.config.api;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 

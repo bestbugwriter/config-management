@@ -1,4 +1,7 @@
-package org.apache.config.core;
+package org.apache.config.api;
+
+import org.apache.config.common.ConfigEntry;
+import org.apache.config.common.ConfigKey;
 
 import java.io.Closeable;
 import java.util.Map;

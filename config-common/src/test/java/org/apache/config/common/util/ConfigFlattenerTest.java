@@ -1,9 +1,9 @@
-package org.apache.config.core.util;
+package org.apache.config.common.util;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.apache.config.core.ConfigEntry;
-import org.apache.config.core.ConfigKey;
+import org.apache.config.common.ConfigEntry;
+import org.apache.config.common.ConfigKey;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 

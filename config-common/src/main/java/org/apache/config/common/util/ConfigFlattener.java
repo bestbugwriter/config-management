@@ -1,12 +1,12 @@
-package org.apache.config.core.util;
+package org.apache.config.common.util;
 
-import org.apache.config.core.ConfigEntry;
-import org.apache.config.core.ConfigKey;
-import org.apache.config.core.ValueType;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.JsonNodeFactory;
 import com.fasterxml.jackson.databind.node.NullNode;
+import org.apache.config.common.ConfigEntry;
+import org.apache.config.common.ConfigKey;
+import org.apache.config.common.ValueType;
 
 import java.time.Instant;
 import java.util.HashMap;

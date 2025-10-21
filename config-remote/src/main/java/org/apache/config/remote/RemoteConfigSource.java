@@ -2,10 +2,10 @@ package org.apache.config.remote;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.apache.config.core.ConfigEntry;
-import org.apache.config.core.ConfigKey;
-import org.apache.config.core.ConfigSource;
-import org.apache.config.core.util.ConfigFlattener;
+import org.apache.config.common.ConfigEntry;
+import org.apache.config.common.ConfigKey;
+import org.apache.config.api.ConfigSource;
+import org.apache.config.common.util.ConfigFlattener;
 
 import java.net.URI;
 import java.net.http.HttpClient;

@@ -1,6 +1,6 @@
 package org.apache.config.jdbc;
 
-import org.apache.config.core.ConfigManager;
+import org.apache.config.api.ConfigManager;
 import org.apache.config.core.DefaultConfigManager;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;

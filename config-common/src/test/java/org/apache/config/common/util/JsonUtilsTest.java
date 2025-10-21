@@ -1,4 +1,4 @@
-package org.apache.config.core.util;
+package org.apache.config.common.util;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Assertions;

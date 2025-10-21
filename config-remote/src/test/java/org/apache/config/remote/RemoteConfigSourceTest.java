@@ -1,6 +1,6 @@
 package org.apache.config.remote;
 
-import org.apache.config.core.ConfigManager;
+import org.apache.config.api.ConfigManager;
 import org.apache.config.core.DefaultConfigManager;
 import com.sun.net.httpserver.HttpServer;
 import org.junit.jupiter.api.AfterEach;

@@ -2,11 +2,11 @@ package org.apache.config.file;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.apache.config.core.ConfigEntry;
-import org.apache.config.core.ConfigKey;
-import org.apache.config.core.WatchableConfigSource;
-import org.apache.config.core.util.ConfigFlattener;
-import org.apache.config.core.util.JsonUtils;
+import org.apache.config.common.ConfigEntry;
+import org.apache.config.common.ConfigKey;
+import org.apache.config.api.WatchableConfigSource;
+import org.apache.config.common.util.ConfigFlattener;
+import org.apache.config.common.util.JsonUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

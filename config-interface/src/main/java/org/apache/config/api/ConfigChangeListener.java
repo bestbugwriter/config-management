@@ -1,4 +1,6 @@
-package org.apache.config.core;
+package org.apache.config.api;
+
+import org.apache.config.common.ConfigKey;
 
 import java.util.Set;
 

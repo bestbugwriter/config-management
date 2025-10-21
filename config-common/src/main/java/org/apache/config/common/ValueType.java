@@ -1,4 +1,4 @@
-package org.apache.config.core;
+package org.apache.config.common;
 
 public enum ValueType {
     STRING,

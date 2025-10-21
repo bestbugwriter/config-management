@@ -1,8 +1,8 @@
 package org.apache.config.examples;
 
-import org.apache.config.core.ConfigChangeListener;
-import org.apache.config.core.ConfigKey;
-import org.apache.config.core.ConfigManager;
+import org.apache.config.api.ConfigChangeListener;
+import org.apache.config.common.ConfigKey;
+import org.apache.config.api.ConfigManager;
 import org.apache.config.core.DefaultConfigManager;
 import org.apache.config.file.FileConfigSource;
 

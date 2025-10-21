@@ -1,4 +1,4 @@
-package org.apache.config.core;
+package org.apache.config.api;
 
 import java.io.IOException;
 import java.util.function.Consumer;

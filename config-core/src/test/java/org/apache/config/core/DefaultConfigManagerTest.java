@@ -3,6 +3,10 @@ package org.apache.config.core;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import org.apache.config.api.ConfigChangeListener;
+import org.apache.config.api.ConfigSource;
+import org.apache.config.common.ConfigEntry;
+import org.apache.config.common.ConfigKey;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 

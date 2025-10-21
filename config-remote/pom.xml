@@ -14,12 +14,23 @@
     <dependencies>
         <dependency>
             <groupId>org.apache</groupId>
-            <artifactId>config-core</artifactId>
+            <artifactId>config-interface</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache</groupId>
+            <artifactId>config-common</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache</groupId>
+            <artifactId>config-core</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

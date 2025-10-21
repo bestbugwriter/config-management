@@ -10,6 +10,8 @@
     <name>Config Manager Parent</name>
 
     <modules>
+        <module>config-common</module>
+        <module>config-interface</module>
         <module>config-core</module>
         <module>config-file</module>
         <module>config-jdbc</module>
