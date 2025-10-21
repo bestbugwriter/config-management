@@ -1,0 +1,10 @@
+app:
+  default:
+    name: demo-app
+    timeout: 30
+    features:
+      - login
+      - signup
+    db:
+      host: localhost
+      port: 5432
